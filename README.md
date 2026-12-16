@@ -358,6 +358,18 @@ That leaves the rest of the pipeline as a major suspect: installing chunk sectio
 
 This can also explain why **1:1 and 1:128 sampling can feel incredibly similar in-game**. Because both settings prepare terrain in Myelin cache before Minecraft even needs it, making the calculation faster will not necessarily make chunks appear sooner.
 
+## AI assistance
+
+Idea of Myelin started with my own questioning and research. I designed how everything works and behaves. Such as Flight Mode, Surface chunks, the prefetch cache, moving snapshot generation to a new library mod (NullFrame Core), region path, GUI design, creating sampling steps and adding correction noise on top, separating biome sampling from noise sampling, and more than I can count.
+
+Even crazier, some of the ideas I later implemented came to me in my sleep :D, such as giving every worker its own reusable DirectByteBuffer.
+
+But, as some might dislike, almost all of the code was written by my AI agents, based on my designs and directing. I made the decisions, rejected ideas I didn't like and spent a lot of time benchmarking, debugging and testing it on different hardware and servers.
+
+Every number in this page is from my own tests, and I made the assets myself (icon, banner, GIFs etc.).
+
+I might have actually played with the mod in-game as much as I developed it. Although some issues remain (for example, some plants on chunk borders are not fully generated), I tried to make sure that no major issues remain that could disrupt gameplay.
+
 # Credits and licensing
 
 Myelin uses **NullFrame Core** and [Cubiomes by Cubitect](https://github.com/Cubitect/cubiomes).
